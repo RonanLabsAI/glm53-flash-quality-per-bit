@@ -1,0 +1,33 @@
+{
+  "path": "<nas-models>/unsloth__GLM-5.3-Flash-GGUF/UD-Q4_K_XL",
+  "directory_bytes": 199707321347,
+  "gguf_bytes": 199707321347,
+  "shards": [
+    {
+      "name": "GLM-5.3-Flash-UD-Q4_K_XL-00001-of-00006.gguf",
+      "bytes": 9429859
+    },
+    {
+      "name": "GLM-5.3-Flash-UD-Q4_K_XL-00002-of-00006.gguf",
+      "bytes": 49198039200
+    },
+    {
+      "name": "GLM-5.3-Flash-UD-Q4_K_XL-00003-of-00006.gguf",
+      "bytes": 49988626304
+    },
+    {
+      "name": "GLM-5.3-Flash-UD-Q4_K_XL-00004-of-00006.gguf",
+      "bytes": 48700701344
+    },
+    {
+      "name": "GLM-5.3-Flash-UD-Q4_K_XL-00005-of-00006.gguf",
+      "bytes": 49026026752
+    },
+    {
+      "name": "GLM-5.3-Flash-UD-Q4_K_XL-00006-of-00006.gguf",
+      "bytes": 2784497888
+    }
+  ],
+  "reference_parameter_count": 321323031390,
+  "gguf_bits_per_reference_parameter": 4.972125912869504
+}

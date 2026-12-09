@@ -1,0 +1,375 @@
+{
+  "exl3": {
+    "accuracy": {
+      "code": {
+        "correct": 0,
+        "n": 30
+      },
+      "math": {
+        "correct": 6,
+        "n": 30
+      },
+      "reasoning": {
+        "correct": 0,
+        "n": 30
+      },
+      "metar": {
+        "correct": 30,
+        "n": 30
+      }
+    },
+    "correct": 36,
+    "n": 120,
+    "rerun": {
+      "n": 120,
+      "exact_output_agreement": 120,
+      "verdict_flips": 0,
+      "improved": 0,
+      "worsened": 0,
+      "flip_ids": []
+    },
+    "rerun_correct": 36,
+    "length_limited": [
+      40,
+      40
+    ],
+    "decode": {
+      "1": {
+        "median_tokens_per_s": 82.39700666002842,
+        "repeats": [
+          82.48585865521638,
+          82.39700666002842,
+          82.3921472644402
+        ]
+      },
+      "16": {
+        "median_tokens_per_s": 80.27269343255928,
+        "repeats": [
+          80.14845054673988,
+          80.27269343255928,
+          80.2995304676883
+        ]
+      }
+    },
+    "prefill": {},
+    "telemetry": {
+      "samples": 387,
+      "peak_temp_c": 52.0,
+      "peak_w": 574.89,
+      "peak_hbm_mib": 176758.0
+    },
+    "errors": [],
+    "calibration_error_prompts": 0,
+    "memory": {
+      "gpu": "DGX-GB300-GPU1",
+      "idle_hbm_mib": 22,
+      "ready_hbm_mib": 168472,
+      "ready_delta_bytes": 176632627200,
+      "sample_resolution_bytes": 1048576,
+      "host_available_before_bytes": 470107357184,
+      "host_available_ready_bytes": 469470085120,
+      "serving_hbm_bits_per_reference_parameter": 4.39763378145441
+    },
+    "weights": {
+      "path": "<models>/Mia-AiLab__GLM-5.3-Flash-EXL3-4bpw-TensorFold",
+      "directory_bytes": 175716185844,
+      "safetensors_bytes": 175642267944,
+      "payload_bytes": 175622979576,
+      "payload_by_dtype": {
+        "BF16": 19338342912,
+        "F32": 1182072,
+        "I32": 148608,
+        "F16": 456523776,
+        "I16": 155826782208
+      },
+      "stored_nonscale_elements": 87811157118,
+      "reference_parameter_count": 321323031390,
+      "payload_bits_per_reference_parameter": 4.3724965201847805,
+      "safetensors_bits_per_reference_parameter": 4.372976743912698
+    },
+    "versus_reference": {
+      "n": 120,
+      "exact_output_agreement": 45,
+      "verdict_flips": 5,
+      "improved": 1,
+      "worsened": 4,
+      "flip_ids": [
+        "code-049",
+        "math-005",
+        "math-017",
+        "math-022",
+        "math-029"
+      ]
+    },
+    "calibration": {
+      "first_token_text_equal": 19,
+      "prompts": 32,
+      "teacher_forced_top1_equal": 288,
+      "teacher_forced_top1_n": 352,
+      "teacher_forced_nll_n": 352,
+      "mean_reference_nll": 1.5025806740661871,
+      "mean_arm_nll": 1.5778715502132068,
+      "shared_top20_plus_tail_kl_n": 352,
+      "mean_shared_top20_plus_tail_kl": 0.13255332868620412
+    }
+  },
+  "gguf": {
+    "accuracy": {},
+    "correct": 0,
+    "n": 0,
+    "rerun": {
+      "n": 0,
+      "exact_output_agreement": 0,
+      "verdict_flips": 0,
+      "improved": 0,
+      "worsened": 0,
+      "flip_ids": []
+    },
+    "rerun_correct": 0,
+    "length_limited": [
+      0,
+      0
+    ],
+    "decode": {},
+    "prefill": {},
+    "telemetry": {
+      "samples": 3,
+      "peak_temp_c": 44.0,
+      "peak_w": 215.28,
+      "peak_hbm_mib": 22.0
+    },
+    "errors": [],
+    "calibration_error_prompts": 0,
+    "weights": {
+      "path": "<nas-models>/unsloth__GLM-5.3-Flash-GGUF/UD-Q4_K_XL",
+      "directory_bytes": 199707321347,
+      "gguf_bytes": 199707321347,
+      "reference_parameter_count": 321323031390,
+      "gguf_bits_per_reference_parameter": 4.972125912869504
+    },
+    "versus_reference": {
+      "n": 0,
+      "exact_output_agreement": 0,
+      "verdict_flips": 0,
+      "improved": 0,
+      "worsened": 0,
+      "flip_ids": []
+    }
+  },
+  "nvfp4": {
+    "accuracy": {
+      "code": {
+        "correct": 0,
+        "n": 30
+      },
+      "math": {
+        "correct": 7,
+        "n": 30
+      },
+      "reasoning": {
+        "correct": 0,
+        "n": 30
+      },
+      "metar": {
+        "correct": 30,
+        "n": 30
+      }
+    },
+    "correct": 37,
+    "n": 120,
+    "rerun": {
+      "n": 120,
+      "exact_output_agreement": 120,
+      "verdict_flips": 0,
+      "improved": 0,
+      "worsened": 0,
+      "flip_ids": []
+    },
+    "rerun_correct": 37,
+    "length_limited": [
+      44,
+      44
+    ],
+    "decode": {
+      "1": {
+        "median_tokens_per_s": 96.08339123744919,
+        "repeats": [
+          96.17115852779649,
+          96.08339123744919,
+          96.04553952501155
+        ]
+      },
+      "16": {
+        "median_tokens_per_s": 93.94964481090831,
+        "repeats": [
+          93.78673943399377,
+          93.94964481090831,
+          93.97586599961868
+        ]
+      }
+    },
+    "prefill": {},
+    "telemetry": {
+      "samples": 312,
+      "peak_temp_c": 52.0,
+      "peak_w": 605.81,
+      "peak_hbm_mib": 193468.0
+    },
+    "errors": [],
+    "calibration_error_prompts": 0,
+    "memory": {
+      "gpu": "DGX-GB300-GPU1",
+      "idle_hbm_mib": 22,
+      "ready_hbm_mib": 185184,
+      "ready_delta_bytes": 194156429312,
+      "sample_resolution_bytes": 1048576,
+      "host_available_before_bytes": 470408429568,
+      "host_available_ready_bytes": 466867388416,
+      "serving_hbm_bits_per_reference_parameter": 4.833924999950499
+    },
+    "weights": {
+      "path": "<models>/nvidia__GLM-5.3-Flash-NVFP4",
+      "directory_bytes": 204476295889,
+      "safetensors_bytes": 204439103396,
+      "payload_bytes": 204419110596,
+      "payload_by_dtype": {
+        "F32": 14832072,
+        "BF16": 32921208060,
+        "F8_E4M3": 19053674496,
+        "U8": 152429395968
+      },
+      "stored_nonscale_elements": 168893635422,
+      "reference_parameter_count": 321323031390,
+      "payload_bits_per_reference_parameter": 5.0894356302244645,
+      "safetensors_bits_per_reference_parameter": 5.089933392240801
+    },
+    "versus_reference": {
+      "n": 120,
+      "exact_output_agreement": 44,
+      "verdict_flips": 4,
+      "improved": 1,
+      "worsened": 3,
+      "flip_ids": [
+        "code-049",
+        "math-005",
+        "math-019",
+        "math-023"
+      ]
+    },
+    "calibration": {
+      "first_token_text_equal": 17,
+      "prompts": 32,
+      "teacher_forced_top1_equal": 279,
+      "teacher_forced_top1_n": 352,
+      "teacher_forced_nll_n": 352,
+      "mean_reference_nll": 1.5025806740661871,
+      "mean_arm_nll": 1.476150626485998,
+      "shared_top20_plus_tail_kl_n": 352,
+      "mean_shared_top20_plus_tail_kl": 0.12917538374487295
+    }
+  },
+  "reference": {
+    "accuracy": {
+      "code": {
+        "correct": 1,
+        "n": 30
+      },
+      "math": {
+        "correct": 8,
+        "n": 30
+      },
+      "reasoning": {
+        "correct": 0,
+        "n": 30
+      },
+      "metar": {
+        "correct": 30,
+        "n": 30
+      }
+    },
+    "correct": 39,
+    "n": 120,
+    "rerun": {
+      "n": 120,
+      "exact_output_agreement": 120,
+      "verdict_flips": 0,
+      "improved": 0,
+      "worsened": 0,
+      "flip_ids": []
+    },
+    "rerun_correct": 39,
+    "length_limited": [
+      29,
+      29
+    ],
+    "decode": {
+      "1": {
+        "median_tokens_per_s": 3.4520347179278588,
+        "repeats": [
+          3.392077431782505,
+          3.4520347179278588,
+          3.4520427753531004
+        ]
+      },
+      "16": {
+        "median_tokens_per_s": 53.869821998618626,
+        "repeats": [
+          53.907196494738265,
+          53.869821998618626,
+          53.85857190773617
+        ]
+      }
+    },
+    "prefill": {},
+    "telemetry": {
+      "samples": 3904,
+      "peak_temp_c": 57.0,
+      "peak_w": 1076.28,
+      "peak_hbm_mib": 221742.0
+    },
+    "errors": [],
+    "calibration_error_prompts": 0,
+    "memory": {
+      "gpu": "DGX-GB300-GPU1",
+      "idle_hbm_mib": 22,
+      "ready_hbm_mib": 220692,
+      "ready_delta_bytes": 231389265920,
+      "sample_resolution_bytes": 1048576,
+      "serving_hbm_bits_per_reference_parameter": 5.760913306937042
+    },
+    "weights": {
+      "path": "<models>/zai-org__GLM-5.3-Flash",
+      "directory_bytes": 328366204156,
+      "safetensors_bytes": 328337455672,
+      "payload_bytes": 328326771576,
+      "payload_by_dtype": {
+        "F32": 77939064,
+        "BF16": 13852193280,
+        "F8_E4M3": 314396639232
+      },
+      "stored_nonscale_elements": 321323031390,
+      "reference_parameter_count": 321323031390,
+      "payload_bits_per_reference_parameter": 8.174372565967719,
+      "safetensors_bits_per_reference_parameter": 8.174638568587046
+    },
+    "versus_reference": {
+      "n": 120,
+      "exact_output_agreement": 120,
+      "verdict_flips": 0,
+      "improved": 0,
+      "worsened": 0,
+      "flip_ids": []
+    },
+    "calibration": {
+      "first_token_text_equal": 32,
+      "prompts": 32,
+      "teacher_forced_top1_equal": 352,
+      "teacher_forced_top1_n": 352,
+      "teacher_forced_nll_n": 352,
+      "mean_reference_nll": 1.5025806740661871,
+      "mean_arm_nll": 1.5025806740661871,
+      "shared_top20_plus_tail_kl_n": 352,
+      "mean_shared_top20_plus_tail_kl": 0.0
+    }
+  }
+}

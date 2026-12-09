@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "env",
+    "LD_LIBRARY_PATH=<station-home>/llamacpp/bin:<station-home>/ronanlabs-w14b:",
+    "<station-home>/llamacpp/bin/llama-server",
+    "-m",
+    "<nas-models>/unsloth__GLM-5.3-Flash-GGUF/UD-Q4_K_XL/GLM-5.3-Flash-UD-Q4_K_XL-00001-of-00006.gguf",
+    "-ngl",
+    "999",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "19431",
+    "-c",
+    "32768",
+    "-np",
+    "16",
+    "--jinja",
+    "--reasoning",
+    "off"
+  ],
+  "gpu": "DGX-GB300-GPU1"
+}

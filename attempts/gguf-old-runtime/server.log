@@ -1,0 +1,13 @@
+0.00.503.344 I srv  llama_server: initializing ...
+0.00.503.360 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.507.737 W srv  llama_server: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.512.233 I srv    load_model: loading model '<nas-models>/unsloth__GLM-5.3-Flash-GGUF/UD-Q4_K_XL/GLM-5.3-Flash-UD-Q4_K_XL-00001-of-00006.gguf'
+0.00.910.338 E llama_model_load: error loading model: unknown model architecture: 'glm5next'
+0.00.910.348 E llama_model_load_from_file_impl: failed to load model
+0.00.911.895 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model
+0.00.995.125 E llama_model_load: error loading model: unknown model architecture: 'glm5next'
+0.00.995.130 E llama_model_load_from_file_impl: failed to load model
+0.00.995.135 E cmn  common_init_: failed to load model '<nas-models>/unsloth__GLM-5.3-Flash-GGUF/UD-Q4_K_XL/GLM-5.3-Flash-UD-Q4_K_XL-00001-of-00006.gguf'
+0.00.995.139 E srv    load_model: failed to load model, '<nas-models>/unsloth__GLM-5.3-Flash-GGUF/UD-Q4_K_XL/GLM-5.3-Flash-UD-Q4_K_XL-00001-of-00006.gguf'
+0.00.995.141 I srv    operator(): operator(): cleaning up before exit...
+0.00.996.957 E srv  llama_server: exiting due to model loading error

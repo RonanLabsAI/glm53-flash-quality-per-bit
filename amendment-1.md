@@ -1,0 +1,3 @@
+# Study 3 · Dec 8, 2026 GGUF launcher amendment
+
+The CPU-only optional GGUF preflight returned `libllama-server-impl.so: cannot open shared object file` and subsequently identified libnccl.so.2 as a second loader dependency. Put the existing llama.cpp bundle and Station NCCL directory on its library path. With CUDA hidden, that exact binary reports `version: 0.5.0-dev (build 0, commit unknown)` and its library includes the glm5-next architecture. Explicitly pass its documented `--reasoning off` flag to honor the original battery setting. The startup bound, model choice and estimands are unchanged.

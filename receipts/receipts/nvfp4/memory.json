@@ -1,0 +1,9 @@
+{
+  "gpu": "DGX-GB300-GPU1",
+  "idle_hbm_mib": 22,
+  "ready_hbm_mib": 185184,
+  "ready_delta_bytes": 194156429312,
+  "sample_resolution_bytes": 1048576,
+  "host_available_before_bytes": 470408429568,
+  "host_available_ready_bytes": 466867388416
+}

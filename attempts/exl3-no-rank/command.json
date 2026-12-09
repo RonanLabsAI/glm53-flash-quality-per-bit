@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "/tmp/tensorfold-gb300-v2",
+    "serve",
+    "<models>/Mia-AiLab__GLM-5.3-Flash-EXL3-4bpw-TensorFold",
+    "--backend",
+    "cuda",
+    "--device",
+    "0",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "19431",
+    "--no-thinking",
+    "--no-drafts",
+    "--no-update-check",
+    "--context",
+    "8192",
+    "--parallel",
+    "16",
+    "--prompt-cache-gib",
+    "0"
+  ],
+  "gpu": "DGX-GB300-GPU1"
+}
